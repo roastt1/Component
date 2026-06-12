@@ -8,7 +8,9 @@ export default function Home() {
         <Link href="/components/Button">Button</Link>
         <Link href="/components/Card">Card</Link>
         <Link href="/components/Modal">Modal</Link>
+        ㅋㅋㅋㅋ
       </nav>
+      
     </>
   );
 }
