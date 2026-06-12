@@ -9,6 +9,7 @@ export default function Home() {
         <Link href="/components/Card">Card</Link>
         <Link href="/components/Modal">Modal</Link>
         ㅋㅋㅋㅋ
+        두번째테스트
       </nav>
       
     </>
